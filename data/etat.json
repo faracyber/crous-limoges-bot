@@ -7,11 +7,11 @@
     "3091": "2026-12-17T19:25:29+01:00",
     "561": "2026-12-24T01:06:48+01:00"
   },
-  "echecs_consecutifs": 17,
+  "echecs_consecutifs": 0,
   "tool_id": 48,
-  "tool_id_verifie_le": "2026-12-24",
+  "tool_id_verifie_le": "2026-12-28",
   "mode": "api",
-  "derniere_reussite": "2026-12-24T13:51:42+01:00",
-  "dernier_heartbeat": "2026-12-27",
+  "derniere_reussite": "2026-12-28T11:54:27+01:00",
+  "dernier_heartbeat": "2026-12-28",
   "derniere_alerte_panne": "2026-12-28T00:25:40.870046+01:00"
 }
